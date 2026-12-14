@@ -3,3 +3,4 @@ venv
 .kilo
 .mypy_cache
 .vscode
+settings.json
