@@ -20,7 +20,8 @@ class Deck:
         self.all_cards = []
         for suit in suits:
             for rank in ranks:
-                self.all_cards.append(Card(suit,rank))
+                self.all_cards.append(Card(suit,rank)) #cards are stored as class objects so value can be used
+            #all_cards = [Card('Hearts', 'Two'), Card('Hearts', 'Three'), ..., Card('Clubs', 'Ace')]
     def __str__(self):
         return "Deck of " + str(len(self.all_cards)) + " cards" 
     def shuffle(self):
