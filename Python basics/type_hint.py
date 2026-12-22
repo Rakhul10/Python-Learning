@@ -82,3 +82,4 @@ class mypython:
 num1 = mypython(10)
 num2 = mypython(20)
 print(num1 + num2)  # Output: 30
+

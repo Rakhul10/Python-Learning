@@ -1,2 +1,7 @@
 venv
 .env
+.kilo
+.mypy_cache
+.vscode
+settings.json
+*_cache*
